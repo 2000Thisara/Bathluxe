@@ -1,4 +1,8 @@
-
+form{
+  justify-content:center;
+  align-items: center;
+  background-color: #967951;
+}
 
 .header-main {
     width: 100%;

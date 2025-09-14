@@ -70,8 +70,6 @@ $total = $productPrice * $quantity;
 <p>Quantity: <?php echo htmlspecialchars($quantity); ?></p>
 <p>Total Price: $ <?php echo htmlspecialchars($total); ?></p>
 
-</form>
-<form>
     <p><input type="text" class="input" id="address" name="address" placeholder="Full Name"><p>
     <p><input type="text" class="input" id="address" name="address" placeholder="Address"><p>
     <p><input type="text" class="input" id="address" name="address" placeholder="Credit Card No"><p>
